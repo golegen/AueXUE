@@ -43,3 +43,8 @@ public/feed.json
 .tmp-*
 .cf-functions-build/
 dist/
+
+# 隐私配置（严禁推送远程）
+wrangler.toml
+.dev.vars
+.agents/
