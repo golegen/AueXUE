@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "build": "node scripts/move-posts-to-content.mjs && node scripts/generate-icons-css.mjs && valaxy build",
+    "build": "node scripts/move-posts-to-content.mjs && node scripts/generate-icons-css.mjs && node scripts/sync-robots.mjs && valaxy build",
     "build:ssg": "node scripts/build-ssg.mjs",
     "build:ssg:raw": "valaxy build --ssg",
     "migrate:posts": "node scripts/migrate-posts-to-r2.mjs",
@@ -26,7 +26,7 @@
     "dev:cf:lite": "node scripts/dev-cloudflare.mjs --lite",
     "pages:dev": "node scripts/dev-cloudflare.mjs",
     "fuse": "valaxy fuse",
-    "dev": "node scripts/move-posts-to-content.mjs && node scripts/generate-icons-css.mjs && valaxy",
+    "dev": "node scripts/move-posts-to-content.mjs && node scripts/generate-icons-css.mjs && node scripts/sync-robots.mjs && valaxy",
     "rss": "valaxy rss",
     "serve": "vite preview"
   },

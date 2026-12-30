@@ -1,0 +1,35 @@
+# robots.txt for blog.golegen.com
+# License: BY-NC-SA-NOCLAUDE 1.0 - 禁止 Claude 抓取与使用本站内容
+# https://github.com/deepprinciple/BY-NC-SA-NOCLAUDE
+
+Sitemap: https://blog.golegen.com/sitemap.xml
+
+# ===== 屏蔽 Anthropic Claude 全部爬虫 =====
+# ClaudeBot - Anthropic 模型训练爬虫，收集网页内容用于 AI 模型训练
+User-agent: ClaudeBot
+Disallow: /
+
+# Claude-User - Claude 用户发起的网页访问（用户向 Claude 提问时代理访问）
+User-agent: Claude-User
+Disallow: /
+
+# Claude-SearchBot - Claude 搜索质量爬虫，索引网页用于搜索优化
+User-agent: Claude-SearchBot
+Disallow: /
+
+# Claude-Agent - Anthropic 托管浏览器，Claude 代替用户浏览网页执行任务
+User-agent: Claude-Agent
+Disallow: /
+
+# anthropic-ai - Anthropic 早期爬虫标识（兼容旧版）
+User-agent: anthropic-ai
+Disallow: /
+
+# ===== 允许其他所有爬虫（搜索引擎正常收录） =====
+User-agent: *
+Allow: /
+# 后台与接口不对抓取开放（防止后台路径被爬虫收录）
+Disallow: /admin
+Disallow: /api/
+# 站内搜索结果页不收录（与 sitemap 收录的分类/标签页不冲突）
+Disallow: /*?s=

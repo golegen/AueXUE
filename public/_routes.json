@@ -3,6 +3,7 @@
   "include": [
     "/api/*",
     "/atom.xml",
+    "/sitemap.xml",
     "/*.html"
   ],
   "exclude": [
