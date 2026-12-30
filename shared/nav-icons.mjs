@@ -23,11 +23,6 @@ export const mainNavItems = [
     link: '/files',
   },
   {
-    text: '管理',
-    icon: 'i-ant-design:setting-filled',
-    link: '/admin',
-  },
-  {
     text: '相册',
     icon: 'i-ant-design:picture-filled',
     link: '/gallery',

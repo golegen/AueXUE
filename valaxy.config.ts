@@ -4,6 +4,7 @@ import { addonMeting } from 'valaxy-addon-meting'
 import { addonHitokoto } from 'valaxy-addon-hitokoto'
 import { addonTwikoo } from 'valaxy-addon-twikoo'
 import { vaFoucLoader } from './plugins/va-fouc-loader'
+import { vaInsightScript } from './plugins/va-insight-script'
 import { disableSsgHydration } from './plugins/disable-ssg-hydration'
 import { albumWebdavConfigPlugin } from './plugins/album-webdav-config'
 import { albumWebdavProxy } from './plugins/album-webdav-proxy'
@@ -58,7 +59,7 @@ export default defineValaxyConfig({
   },
 
   vite: {
-    plugins: [patchVercountNoPeer(), twikooLocalPlugin(), excludePagesPostsMd(), excludeThemePaginationPage(), albumWebdavConfigPlugin(), albumWebdavProxy(), dynamicPostsDevApi(), disableSsgHydration(), vaFoucLoader({
+    plugins: [vaInsightScript({ src: 'https://insightweb.bidexin.com/script.js?siteId=f506b164-4f86-47a1-85bf-ad269e5a63fe' }), patchVercountNoPeer(), twikooLocalPlugin(), excludePagesPostsMd(), excludeThemePaginationPage(), albumWebdavConfigPlugin(), albumWebdavProxy(), dynamicPostsDevApi(), disableSsgHydration(), vaFoucLoader({
       avatar: '/favicon.png',
       title: siteConfig.title,
       subtitle: siteConfig.subtitle,
