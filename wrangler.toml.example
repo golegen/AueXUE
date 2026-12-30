@@ -1,0 +1,16 @@
+name = "aiovtue-blog"   # 项目名，可以改
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"   # 这个不能动
+database_name = "aiovtue-blog"   # 名字不一样也要改，最好一样
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"  # `wrangler d1 create` 输出的 database_id
+
+[[r2_buckets]]
+binding = "BUCKET"   # 这个不能动
+bucket_name = "aiovtue-blog"   # 名字不一样也要改，最好一样
+
+[vars]
+SITE_URL = "https://your-domain.example"   # 你的站点地址
