@@ -1,12 +1,12 @@
 /** 供 Cloudflare Functions 使用的轻量站点元数据（避免打包 valaxy） */
 export const siteMeta = {
-  url: 'https://aiovtue-blog.pages.dev',
+  url: 'https://blog.golegen.com',
   lang: 'zh-CN',
-  title: 'AIOVTUE',
-  subtitle: '雪',
-  description: '雨是神的烟花',
+  title: 'Golegen',
+  subtitle: '凌泉素问',
+  description: '文化瑰宝《山海经》永远的经典',
   author: {
-    name: 'AIOVTUE',
+    name: '凌泉素问',
   },
-  themePrimary: '#DF9193',
+  themePrimary: '#ccb10c',
 } as const
